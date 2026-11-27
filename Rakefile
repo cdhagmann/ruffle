@@ -26,3 +26,12 @@ task :compile do
 end
 
 # Rake::Task[:spec].prerequisites << :compile
+
+
+task :rust_build do
+  `cargo rustc --release`
+  `mv -f ./target/release/libfib.so ./lib/fib` # Change here according to your OS.
+end
+
+task :build => :rust_build
+task :spec => :rust_build

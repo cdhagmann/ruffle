@@ -23,6 +23,7 @@ GEM
     rspec-support (3.10.3)
 
 PLATFORMS
+  arm64-darwin-21
   x86_64-darwin-21
 
 DEPENDENCIES
@@ -31,4 +32,4 @@ DEPENDENCIES
   ruffle!
 
 BUNDLED WITH
-   2.4.0.dev
+   2.3.22
